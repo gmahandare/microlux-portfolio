@@ -21,7 +21,7 @@ Systems architect and founder with 15+ years building offline/online production 
   Tour operator booking, itinerary, finance.
 - **Microlux Cargo** — https://cargo.microlux.online
   Clearing, forwarding & transport management.
-- **School Management** — https://sms.microlux.online
+- **Microlux School ERP** — https://sms.microlux.online
   Multi-school administration, student records, billing, reporting.
 
 ## ERP & Accounting
